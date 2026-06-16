@@ -34,34 +34,6 @@ tenho 15 meses de experiência com desenvolvimento de aplicações web utilizand
 * HTML/CSS
 * Bootstrap
 
-## Projetos em Destaque
-
-### Event-Driven AWS
-
-Projeto desenvolvido para estudo e implementação de arquiteturas orientadas a eventos utilizando serviços serverless da AWS.
-
-**Tecnologias:** AWS Lambda, SQS, API Gateway, DynamoDB, Terraform e Python.
-
-**Conceitos explorados:**
-
-* Processamento assíncrono
-* Desacoplamento
-* Idempotência
-* Observabilidade
-* Infrastructure as Code
-
----
-
-### SaaS Multi-Tenant
-
-Projeto SaaS em desenvolvimento voltado à consolidação de conceitos de arquitetura cloud, autenticação, escalabilidade e boas práticas de desenvolvimento backend.
-
-**Tecnologias:** Django, AWS, PostgreSQL e Terraform.
-
-## Objetivo
-
-Meu objetivo é atuar como desenvolvedor focado em Backend e Cloud, construindo aplicações escaláveis e aprofundando conhecimentos em arquitetura distribuída, computação em nuvem e engenharia de software.
-
 ## Contato
 
 📧 [gabriel_ramos_dev@outlook.com](mailto:gabriel_ramos_dev@outlook.com)
