@@ -1,27 +1,67 @@
 # Gabriel Linhares
 
-Desenvolvedor Full Stack com foco em Backend e Cloud AWS.
+Desenvolvedor Full Stack com foco em Backend, Cloud Computing e Arquiteturas Serverless na AWS.
 
-🎓 AWS Certified Developer Associate (DVA-C02)
-🎓 AWS Certified Cloud Practitioner (CLF-C02)
+tenho 15 meses de experiência com desenvolvimento de aplicações web utilizando Python, Django e JavaScript. Atualmente venho aprofundando meus conhecimentos em arquitetura cloud através da construção de projetos práticos envolvendo AWS, Terraform e padrões de sistemas distribuídos.
 
-## Tecnologias
+## Certificações AWS
 
-- Python
-- Django
-- AWS
-- Terraform
-- JavaScript
-- Next.js
+* AWS Certified Developer Associate (DVA-C02)
+* AWS Certified Cloud Practitioner (CLF-C02)
 
-## Projetos em destaque
+## Principais Tecnologias
+
+**Backend**
+
+* Python
+* Django
+* REST APIs
+
+**Cloud & DevOps**
+
+* AWS Lambda
+* Lambda Layers
+* API Gateway
+* DynamoDB
+* Amazon SQS
+* CloudWatch
+* Terraform
+* GitHub Actions
+
+**Frontend**
+
+* JavaScript
+* HTML/CSS
+* Bootstrap
+
+## Projetos em Destaque
 
 ### Event-Driven AWS
-Projeto focado em arquitetura serverless utilizando Lambda, SQS, API Gateway e DynamoDB.
+
+Projeto desenvolvido para estudo e implementação de arquiteturas orientadas a eventos utilizando serviços serverless da AWS.
+
+**Tecnologias:** AWS Lambda, SQS, API Gateway, DynamoDB, Terraform e Python.
+
+**Conceitos explorados:**
+
+* Processamento assíncrono
+* Desacoplamento
+* Idempotência
+* Observabilidade
+* Infrastructure as Code
+
+---
 
 ### SaaS Multi-Tenant
-Sistema SaaS desenvolvido para consolidar conhecimentos em arquitetura cloud e desenvolvimento backend.
+
+Projeto SaaS em desenvolvimento voltado à consolidação de conceitos de arquitetura cloud, autenticação, escalabilidade e boas práticas de desenvolvimento backend.
+
+**Tecnologias:** Django, AWS, PostgreSQL e Terraform.
+
+## Objetivo
+
+Meu objetivo é atuar como desenvolvedor focado em Backend e Cloud, construindo aplicações escaláveis e aprofundando conhecimentos em arquitetura distribuída, computação em nuvem e engenharia de software.
 
 ## Contato
 
-Email: gabriel_ramos_dev@outlook.com
+📧 [gabriel_ramos_dev@outlook.com](mailto:gabriel_ramos_dev@outlook.com)
