@@ -1,16 +1,27 @@
-## Hi there 👋
+# Gabriel Linhares
 
-<!--
-**GabrielLinharesRamos/GabrielLinharesRamos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack com foco em Backend e Cloud AWS.
 
-Here are some ideas to get you started:
+🎓 AWS Certified Developer Associate (DVA-C02)
+🎓 AWS Certified Cloud Practitioner (CLF-C02)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- Python
+- Django
+- AWS
+- Terraform
+- JavaScript
+- Next.js
+
+## Projetos em destaque
+
+### Event-Driven AWS
+Projeto focado em arquitetura serverless utilizando Lambda, SQS, API Gateway e DynamoDB.
+
+### SaaS Multi-Tenant
+Sistema SaaS desenvolvido para consolidar conhecimentos em arquitetura cloud e desenvolvimento backend.
+
+## Contato
+
+Email: gabriel_ramos_dev@outlook.com
